@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <title>{% block titulo %}{% endblock %}</title>
+
+     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="/">Home</a>
+        <a href="/admin">Login</a>
+    </nav>
+
+    <div class="conteudo">
+
+        {% block conteudo %}
+        {% endblock %}
+
+    </div>
+
+</body>
+</html>
